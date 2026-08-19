@@ -1,0 +1,21 @@
+# Données et journaux générés localement
+es_data/
+es_logs/
+*.log
+
+# Environnements et caches Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
